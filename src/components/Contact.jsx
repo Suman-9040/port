@@ -9,7 +9,7 @@ export default function Contact() {
           Let’s build something amazing together
         </p>
 
-        <a href="mailto:sumankishore@gmail.com">
+        <a href="mailto:sumankishorebehera@gmail.com">
           <button className="bg-blue-500 px-6 py-3 rounded-xl">
             Hire Me
           </button>
